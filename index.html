@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pondwise</title>
+<meta name="description" content="A free study app with notes, quizzes, flashcards and lessons.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https: data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pondwise">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#dff2ea">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b2428">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="splash">
+  <svg viewBox="0 0 400 300" aria-hidden="true">
+    <g class="pads"><ellipse cx="60" cy="230" rx="46" ry="15"/><ellipse cx="200" cy="230" rx="46" ry="15"/><ellipse cx="340" cy="230" rx="46" ry="15"/></g>
+    <g class="hop"><ellipse cx="0" cy="-22" rx="34" ry="26" fill="#8bd46e"/><circle cx="-16" cy="-46" r="12" fill="#8bd46e"/><circle cx="16" cy="-46" r="12" fill="#8bd46e"/><circle cx="-15" cy="-47" r="7" fill="#fff"/><circle cx="17" cy="-47" r="7" fill="#fff"/><circle cx="-13" cy="-47" r="3.6" fill="#0f3336"/><circle cx="19" cy="-47" r="3.6" fill="#0f3336"/><path d="M-14-24q14 12 30 0" fill="none" stroke="#0f3336" stroke-width="3" stroke-linecap="round"/></g>
+  </svg>
+  <b>Pondwise</b><span id="splashmsg">Filling the pond</span>
+</div>
+<div id="app" hidden>
+  <header id="top"></header>
+  <main id="view" tabindex="-1"></main>
+  <nav id="nav" aria-label="Main"></nav>
+  <button id="ask" data-a="chat"></button>
+</div>
+<div id="layers"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="pick" hidden>
+<script src="art.js"></script>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="core.js"></script>
+<script src="platform.js"></script>
+<script src="maker.js"></script>
+<script src="screens.js"></script>
+<script src="study.js"></script>
+<script src="media.js"></script>
+<script src="chat.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
